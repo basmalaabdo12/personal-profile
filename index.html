@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <title>Personal Profile</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="content">
+    <!-- Navbar -->
+    <div class="navbar">
+      <div class="logo">My Profile</div>
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Services</a></li>
+        <li><a href="#">Skills</a></li>
+        <li><a href="#">Contact Us</a></li>
+      </ul>
+      <button class="btn">Click Me</button>
+    </div>
+
+    <!-- About Me Section -->
+    <div class="about-me">
+      <div class="text">
+        <h1>Creating <span>value through</span> every line of code!</h1>
+        <p>
+          I'm <strong>Basmla Abdo</strong>, a Frontend Web Developer passionate about building modern, responsive, and user-friendly websites. <br>
+          I love turning ideas into elegant, interactive websites, and I'm always learning to improve my skills. <br>
+          Check out my projects and skills!
+        </p>
+      </div>
+      <div class="image">
+        <img id="myImage" src="image/unnamed.png" alt="My photo">
+      </div>
+    </div>
+
+     <!-- Skills Section -->
+  <section class="skills">
+    <h2>SKILLS</h2>
+    <p>Here are the technologies and tools I use to bring ideas to life, build clean interfaces, and craft user experiences that leave an impact.</p>
+
+    <div class="carousel">
+      <button id="prev"><</button>
+
+      <div class="slide active">
+        <h3>Bootstrap</h3>
+        <img src="https://getbootstrap.com/docs/5.0/assets/brand/bootstrap-logo-shadow.png" alt="Bootstrap" />
+        <p>Building responsive layouts with pre-built components.</p>
+      </div>
+
+      <div class="slide">
+        <h3>HTML</h3>
+        <img src="https://cdn-icons-png.flaticon.com/512/732/732212.png" alt="HTML" />
+        <p>Structuring web pages with semantic elements.</p>
+      </div>
+
+      <div class="slide">
+        <h3>CSS</h3>
+        <img src="https://cdn-icons-png.flaticon.com/512/732/732190.png" alt="CSS" />
+        <p>Styling websites with modern designs and effects.</p>
+      </div>
+
+      <div class="slide">
+        <h3>JavaScript</h3>
+        <img src="https://cdn-icons-png.flaticon.com/512/5968/5968292.png" alt="JavaScript" />
+        <p>Adding interactivity and logic to websites.</p>
+      </div>
+
+      <div class="slide">
+        <h3>React</h3>
+        <img src="https://cdn-icons-png.flaticon.com/512/1126/1126012.png" alt="React" />
+        <p>Building dynamic user interfaces with components.</p>
+      </div>
+
+      <button id="next">></button>
+    </div>
+
+    <div class="dots" id="dots"></div>
+  </section>
+<div class="projects">
+    <h2>PROJECTS</h2>
+    <div class="filter-buttons">
+      <button onclick="filterProjects('all')">All</button>
+      <button onclick="filterProjects('html')">HTML & CSS</button>
+      <button onclick="filterProjects('js')">JavaScript</button>
+    </div>
+    <div class="project-list" id="projectList">
+      <div class="project html js">
+        <h3>POS Store System</h3>
+        <p>A point-of-sale web system with order tracking, admin dashboard, and responsive layout using HTML, CSS & JavaScript.</p>
+        <a class="visit-btn" href="#">Visit Project</a>
+      </div>
+
+      <div class="project html">
+        <h3>Studio Website</h3>
+        <p>Modern studio website with responsive design, animated sections, and clean UI using HTML, CSS & minimal JavaScript.</p>
+        <a class="visit-btn" href="#">Visit Project</a>
+      </div>
+
+      <div class="project html js">
+        <h3>CRUD Web App</h3>
+        <p>A complete CRUD system that lets you add, edit, delete, and display data dynamically using HTML, CSS & JavaScript.</p>
+        <a class="visit-btn" href="#">Visit Project</a>
+      </div>
+    </div>
+  </div>
+
+
+    <!-- Contact Us Section -->
+    <section class="contact" id="contact">
+        <h2>Contact <span>Me</span></h2>
+        <p>If you have any questions or just want to say hello, feel free to contact me!</p>
+
+    <form class="contact-form">
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <textarea placeholder="Your Message" rows="5" required></textarea>
+        <button type="submit">Send Message</button>
+    </form>
+    </section>
+
+  </div>
+
+
+<script src="script.js" defer></script>
+
+</body>
+</html>
